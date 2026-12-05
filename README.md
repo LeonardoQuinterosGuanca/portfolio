@@ -1,6 +1,6 @@
 # 👋 Portfolio · Máximo
 
-Mi portfolio personal como **desarrollador web frontend** de Salta, Argentina. Acá presento quién soy, las tecnologías que uso y mis proyectos. Está hecho con **HTML, CSS y JavaScript puro** y usa **GSAP** para las animaciones.
+Mi portfolio personal como **desarrollador full stack junior**. Acá presento quién soy, mi experiencia, las tecnologías que uso y mis proyectos. Está hecho con **HTML, CSS y JavaScript puro** y usa **GSAP** para las animaciones.
 
 🔗 **Demo:** https://leonardoquinterosguanca.github.io/portfolio/
 
@@ -13,10 +13,11 @@ Mi portfolio personal como **desarrollador web frontend** de Salta, Argentina. A
 - **Cursor personalizado** que sigue al mouse con suavizado. Solo aparece en escritorio.
 - **Navegación de vidrio** fija, con un indicador que se mueve a la sección activa. En celular tiene un menú hamburguesa animado.
 - **"Sobre mí"** con el texto que se revela palabra por palabra al hacer scroll, más un *bento grid* con contadores animados.
+- **Experiencia**: línea de tiempo con mi trabajo en Dos Nube Media (frontend con React e integración de APIs).
 - **Marquee de tecnologías** infinito, con íconos de Devicon. Se pausa al pasar el mouse.
 - **Proyectos**: tarjetas con *tilt* 3D, zoom de la imagen y botones "Ver demo" y "Ver código". Se generan desde `js/proyectos.js`.
 - **Contacto**: email que se copia con un clic (muestra un aviso animado), links y formulario con validación conectado a **Formspree**.
-- **Descargar CV** en PDF.
+- **Ver CV con un clic**: `cv.html` muestra el CV en el navegador, sin descargar nada. Desde ahí se puede imprimir o bajar el PDF.
 - **Modo claro/oscuro** con transición suave; recuerda tu elección.
 - **SEO y Open Graph**: al compartir el link se ve una tarjeta con imagen.
 - **Accesible**: navegación con teclado, textos alternativos, buen contraste y respeto de `prefers-reduced-motion`.
@@ -39,13 +40,15 @@ Todos los datos personales están en **un solo archivo**: `js/config.js`.
 | LinkedIn | `js/config.js` → `linkedin` | Pegá la URL de tu perfil. Los botones aparecen solos. |
 | Formulario | `js/config.js` → `formspreeId` | Creá un form gratis en formspree.io y pegá el ID. Si está vacío, el formulario abre el programa de email. |
 | Proyectos | `js/proyectos.js` | Agregá un objeto al array y la tarjeta se crea sola. |
-| CV | `assets/cv-maximo.pdf` | Reemplazalo por tu CV definitivo con el mismo nombre. |
+| CV | `cv.html` | Es la única fuente del CV. Después de editarlo, abrilo, tocá **Imprimir** → "Guardar como PDF" y reemplazá `assets/cv-maximo.pdf`. |
+| Experiencia | `index.html` → sección `#experiencia` | Copiá un `<li class="job">` completo para sumar otra. |
 
 ## 📁 Estructura
 
 ```
 portfolio/
 ├── index.html
+├── cv.html           → CV para ver en el navegador (y fuente del PDF)
 ├── css/styles.css
 ├── js/
 │   ├── config.js     → datos personales (email, GitHub, LinkedIn, Formspree)
@@ -74,4 +77,4 @@ Abrí la carpeta en VS Code y usá **Live Server**, o abrí `index.html` directo
 
 ---
 
-Hecho con ❤️ desde Salta por **Máximo** · [GitHub](https://github.com/LeonardoQuinterosGuanca)
+Hecho con ❤️ por **Máximo** · [GitHub](https://github.com/LeonardoQuinterosGuanca)
