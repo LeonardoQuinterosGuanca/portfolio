@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Máximo · Desarrollador Web Frontend en Salta, Argentina</title>
-  <meta name="description" content="Portfolio de Máximo, desarrollador web frontend junior de Salta, Argentina. Proyectos con HTML, CSS, JavaScript y GSAP. Disponible para trabajo remoto, freelance o presencial.">
+  <title>Máximo · Desarrollador Full Stack Junior</title>
+  <meta name="description" content="Portfolio de Máximo, desarrollador full stack junior con experiencia en React e integración de APIs. Proyectos con HTML, CSS, JavaScript y React. Disponible para trabajo remoto y freelance.">
   <meta name="author" content="Máximo">
   <meta name="theme-color" content="#07070B">
   <link rel="canonical" href="https://leonardoquinterosguanca.github.io/portfolio/">
@@ -13,17 +13,17 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Máximo · Portfolio">
-  <meta property="og:title" content="Máximo · Desarrollador Web Frontend">
-  <meta property="og:description" content="Desarrollador frontend de Salta, Argentina. Conocé mis proyectos y contactame.">
+  <meta property="og:title" content="Máximo · Desarrollador Full Stack Junior">
+  <meta property="og:description" content="Desarrollador full stack junior. React, JavaScript e integración de APIs. Conocé mis proyectos y contactame.">
   <meta property="og:url" content="https://leonardoquinterosguanca.github.io/portfolio/">
   <meta property="og:image" content="https://leonardoquinterosguanca.github.io/portfolio/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Máximo, Desarrollador Web Frontend, Salta, Argentina">
+  <meta property="og:image:alt" content="Máximo, Desarrollador Full Stack Junior">
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Máximo · Desarrollador Web Frontend">
-  <meta name="twitter:description" content="Desarrollador frontend de Salta, Argentina. Conocé mis proyectos y contactame.">
+  <meta name="twitter:title" content="Máximo · Desarrollador Full Stack Junior">
+  <meta name="twitter:description" content="Desarrollador full stack junior. React, JavaScript e integración de APIs. Conocé mis proyectos y contactame.">
   <meta name="twitter:image" content="https://leonardoquinterosguanca.github.io/portfolio/assets/og-image.png">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -34,8 +34,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Máximo",
-    "jobTitle": "Desarrollador Web Frontend Junior",
-    "address": { "@type": "PostalAddress", "addressLocality": "Salta", "addressCountry": "AR" },
+    "jobTitle": "Desarrollador Full Stack Junior",
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "React", "APIs REST", "Git"],
     "url": "https://leonardoquinterosguanca.github.io/portfolio/",
     "sameAs": ["https://github.com/LeonardoQuinterosGuanca"]
   }
@@ -78,6 +78,7 @@
         <span class="nav__indicator" id="nav-indicator" aria-hidden="true"></span>
         <a href="#inicio">Inicio</a>
         <a href="#sobre-mi">Sobre mí</a>
+        <a href="#experiencia">Experiencia</a>
         <a href="#tecnologias">Tecnologías</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#contacto">Contacto</a>
@@ -100,9 +101,10 @@
     <nav aria-label="Menú móvil">
       <a href="#inicio"><small>01</small>Inicio</a>
       <a href="#sobre-mi"><small>02</small>Sobre mí</a>
-      <a href="#tecnologias"><small>03</small>Tecnologías</a>
-      <a href="#proyectos"><small>04</small>Proyectos</a>
-      <a href="#contacto"><small>05</small>Contacto</a>
+      <a href="#experiencia"><small>03</small>Experiencia</a>
+      <a href="#tecnologias"><small>04</small>Tecnologías</a>
+      <a href="#proyectos"><small>05</small>Proyectos</a>
+      <a href="#contacto"><small>06</small>Contacto</a>
     </nav>
     <p class="mobile-menu__foot">maximoleo30@icloud.com</p>
   </div>
@@ -116,21 +118,22 @@
       <div class="hero__grid" aria-hidden="true"></div>
 
       <div class="container hero__content">
-        <p class="badge" data-hero><span class="badge__dot"></span>Disponible para trabajar · Salta, Argentina</p>
+        <p class="badge" data-hero><span class="badge__dot"></span>Disponible para trabajo remoto y freelance</p>
         <h1 class="hero__title" id="hero-title">
           <span class="hero__line" data-hero><span>Hola, soy</span></span>
           <span class="hero__line" data-hero><span class="hero__name">Máximo<span class="accent">.</span></span></span>
         </h1>
         <p class="hero__typed" data-hero>
-          <span class="sr-only">Desarrollador Frontend, creador de experiencias web, desde Salta para el mundo.</span>
+          <span class="sr-only">Desarrollador Full Stack Junior, creador de experiencias web, trabajo remoto para todo el mundo.</span>
           <span aria-hidden="true"><span id="typed"></span><span class="caret"></span></span>
         </p>
-        <p class="hero__lead" data-hero>Construyo sitios y aplicaciones web rápidos, accesibles y con atención al detalle.</p>
+        <p class="hero__lead" data-hero>Construyo aplicaciones web completas: interfaces rápidas y accesibles, conectadas a APIs.</p>
         <div class="hero__ctas" data-hero>
           <a href="#proyectos" class="btn btn--primary magnetic"><span>Ver proyectos</span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a href="assets/cv-maximo.pdf" class="btn btn--ghost magnetic" download><span>Descargar CV</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg></a>
+          <!-- El CV se abre directo en el navegador: un clic y se ve, sin descargar nada -->
+          <a href="cv.html" class="btn btn--ghost magnetic" target="_blank" rel="noopener"><span>Ver CV</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </div>
         <ul class="socials" data-hero>
           <li><a href="https://github.com/LeonardoQuinterosGuanca" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i></a></li>
@@ -149,7 +152,7 @@
         <p class="eyebrow" data-reveal><span>01</span> Sobre mí</p>
         <h2 class="sr-only" id="about-title">Sobre mí</h2>
         <!-- Cada palabra se ilumina a medida que hacés scroll (ver main.js) -->
-        <p class="about__text" id="about-text">Soy Máximo, desarrollador web frontend de Salta, Argentina. Me apasiona transformar ideas en experiencias web rápidas, cuidadas y fáciles de usar. Estoy en constante aprendizaje, construyendo proyectos reales y buscando mi primera oportunidad para sumar valor en un equipo de desarrollo.</p>
+        <p class="about__text" id="about-text">Soy Máximo, desarrollador full stack junior. Me apasiona transformar ideas en experiencias web rápidas, cuidadas y fáciles de usar. Colaboro en productos reales, desde la interfaz en React hasta la integración de APIs, y sigo aprendiendo cada día para sumar valor en un equipo de desarrollo.</p>
 
         <!-- Bento grid con datos rápidos -->
         <div class="bento">
@@ -158,50 +161,81 @@
               <span class="pin"></span>
             </div>
             <div>
-              <h3>Salta, Argentina</h3>
-              <p>UTC−3 · Trabajo con equipos de cualquier zona horaria.</p>
+              <h3>Trabajo 100% remoto</h3>
+              <p>UTC−3 · Me adapto a equipos de cualquier zona horaria.</p>
             </div>
           </article>
           <article class="bento__card bento__card--available tilt" data-reveal>
             <span class="pulse" aria-hidden="true"></span>
             <h3>Disponibilidad</h3>
-            <p>Disponible para trabajo remoto, freelance o presencial en Salta.</p>
+            <p>Disponible para trabajo remoto o freelance, para equipos de todo el mundo.</p>
           </article>
           <article class="bento__card bento__card--learning tilt" data-reveal>
             <i class="devicon-react-original" aria-hidden="true"></i>
-            <h3>Aprendiendo React</h3>
-            <p>El próximo paso: componentes, hooks y estado.</p>
+            <h3>React</h3>
+            <p>Componentes, hooks y consumo de APIs en productos reales.</p>
           </article>
           <article class="bento__card bento__card--stats tilt" data-reveal>
+            <div><strong data-count="2" data-suffix="+">0</strong><span>años de experiencia</span></div>
             <div><strong data-count="3">0</strong><span>proyectos publicados</span></div>
             <div><strong data-count="100" data-suffix="%">0</strong><span>responsive y accesibles</span></div>
-            <div><strong>JS</strong><span>puro, sin frameworks</span></div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCIA ===== -->
+    <section class="section experience" id="experiencia" aria-labelledby="exp-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal><span>02</span> Experiencia</p>
+        <h2 class="section__title" id="exp-title" data-reveal>Dónde <span class="muted">trabajé</span></h2>
+
+        <!-- Línea de tiempo: para sumar otra experiencia, copiá un <li class="job"> completo -->
+        <ol class="timeline">
+          <li class="job glass tilt" data-reveal>
+            <span class="job__dot" aria-hidden="true"></span>
+            <div class="job__head">
+              <div>
+                <h3 class="job__role">Desarrollador Frontend · Colaboración</h3>
+                <p class="job__company">Dos Nube Media</p>
+              </div>
+              <p class="job__date"><time datetime="2024">2024</time> — Actualidad</p>
+            </div>
+            <ul class="job__tasks">
+              <li>Desarrollo del frontend de productos propios de la empresa, como <strong>MediQ</strong> y <strong>DentQ</strong>, con React.</li>
+              <li>Integración de APIs: conexión del frontend con los servicios del backend y manejo de datos.</li>
+              <li>Control y prueba de APIs para asegurar que la información llegue correcta a la interfaz.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologías usadas">
+              <li>React</li><li>JavaScript</li><li>APIs REST</li><li>HTML</li><li>CSS</li><li>Git</li>
+            </ul>
+          </li>
+        </ol>
       </div>
     </section>
 
     <!-- ===== TECNOLOGÍAS ===== -->
     <section class="section tech" id="tecnologias" aria-labelledby="tech-title">
       <div class="container">
-        <p class="eyebrow" data-reveal><span>02</span> Tecnologías</p>
+        <p class="eyebrow" data-reveal><span>03</span> Tecnologías</p>
         <h2 class="section__title" id="tech-title" data-reveal>Mis herramientas <span class="muted">de todos los días</span></h2>
       </div>
 
       <!-- Lista accesible (los lectores de pantalla leen esto y no el carrusel duplicado) -->
       <ul class="sr-only">
-        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub</li><li>React (aprendiendo)</li><li>VS Code</li><li>Chrome DevTools</li><li>Figma</li>
+        <li>React</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>APIs REST</li><li>Git</li><li>GitHub</li><li>npm</li><li>VS Code</li><li>Chrome DevTools</li><li>Figma</li>
       </ul>
 
       <!-- Marquee infinito: el contenido se duplica en JS y se desplaza con CSS -->
       <div class="marquee" aria-hidden="true">
         <ul class="marquee__track" id="marquee">
+          <li><i class="devicon-react-original colored"></i>React</li>
+          <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
           <li><i class="devicon-html5-plain colored"></i>HTML5</li>
           <li><i class="devicon-css3-plain colored"></i>CSS3</li>
-          <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
           <li><i class="devicon-git-plain colored"></i>Git</li>
           <li><i class="devicon-github-original"></i>GitHub</li>
-          <li><i class="devicon-react-original colored"></i>React <small>aprendiendo</small></li>
+          <li><i class="devicon-npm-original-wordmark colored"></i>npm</li>
           <li><i class="devicon-vscode-plain colored"></i>VS Code</li>
           <li><i class="devicon-chrome-plain colored"></i>DevTools</li>
           <li><i class="devicon-figma-plain colored"></i>Figma</li>
@@ -209,8 +243,8 @@
       </div>
       <div class="marquee marquee--reverse" aria-hidden="true">
         <ul class="marquee__track" id="marquee-2">
-          <li>Responsive design</li><li>Accesibilidad</li><li>CSS Grid</li><li>Flexbox</li><li>GSAP</li>
-          <li>APIs REST</li><li>async / await</li><li>localStorage</li><li>SVG</li><li>Canvas</li><li>Git Flow</li>
+          <li>APIs REST</li><li>Integración de APIs</li><li>JSON</li><li>Fetch API</li><li>Hooks</li><li>Componentes</li>
+          <li>Responsive design</li><li>Accesibilidad</li><li>CSS Grid</li><li>Flexbox</li><li>GSAP</li><li>async / await</li><li>localStorage</li><li>SVG</li><li>Canvas</li><li>Git Flow</li>
         </ul>
       </div>
     </section>
@@ -218,7 +252,7 @@
     <!-- ===== PROYECTOS ===== -->
     <section class="section projects" id="proyectos" aria-labelledby="projects-title">
       <div class="container">
-        <p class="eyebrow" data-reveal><span>03</span> Proyectos</p>
+        <p class="eyebrow" data-reveal><span>04</span> Proyectos</p>
         <h2 class="section__title" id="projects-title" data-reveal>Trabajos <span class="muted">seleccionados</span></h2>
         <!-- Las tarjetas se generan desde js/proyectos.js -->
         <div class="projects__list" id="projects-list"></div>
@@ -229,9 +263,9 @@
     <section class="section contact" id="contacto" aria-labelledby="contact-title">
       <div class="container contact__grid">
         <div>
-          <p class="eyebrow" data-reveal><span>04</span> Contacto</p>
+          <p class="eyebrow" data-reveal><span>05</span> Contacto</p>
           <h2 class="contact__title" id="contact-title" data-reveal>¿Trabajamos <span class="gradient-text">juntos?</span></h2>
-          <p class="contact__lead" data-reveal>Estoy buscando mi primera oportunidad como desarrollador frontend. Si tenés un proyecto o una vacante, escribime: respondo rápido.</p>
+          <p class="contact__lead" data-reveal>Busco sumarme a un equipo como desarrollador full stack junior, en remoto o freelance. Si tenés un proyecto o una vacante, escribime: respondo rápido.</p>
 
           <button class="copy-email magnetic" id="copy-email" type="button" data-reveal aria-describedby="copy-hint">
             <span class="copy-email__text">maximoleo30@icloud.com</span>
@@ -247,7 +281,7 @@
             <li data-linkedin><a href="#" data-link="linkedin" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
               LinkedIn <span aria-hidden="true">↗</span></a></li>
-            <li><a href="assets/cv-maximo.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg> Descargar CV</a></li>
+            <li><a href="cv.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg> Ver CV</a></li>
           </ul>
         </div>
 
@@ -279,7 +313,7 @@
     <div class="container footer__inner">
       <p class="footer__big" aria-hidden="true">Máximo<span class="accent">.</span></p>
       <div class="footer__row">
-        <p>Hecho con <span class="heart" aria-label="amor">❤️</span> desde Salta · © <span id="year"></span></p>
+        <p>Hecho con <span class="heart" aria-label="amor">❤️</span> · © <span id="year"></span></p>
         <button class="back-top magnetic" id="back-top" type="button" aria-label="Volver arriba">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
         </button>

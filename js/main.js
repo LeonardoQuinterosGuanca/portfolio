@@ -99,7 +99,7 @@ function initLoader() {
    4. EFECTO MÁQUINA DE ESCRIBIR
    ========================================================= */
 function initTypewriter() {
-  const frases = ['Desarrollador Frontend', 'Creador de experiencias web', 'Desde Salta para el mundo'];
+  const frases = ['Desarrollador Full Stack Junior', 'Creador de experiencias web', 'Trabajo remoto para todo el mundo'];
   const el = $('#typed');
   if (reduceMotion) { el.textContent = frases[0]; return; }
 

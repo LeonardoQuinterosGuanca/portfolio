@@ -286,6 +286,28 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
 .tilt::after { content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; background: radial-gradient(400px circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,.07), transparent 45%); opacity: 0; transition: opacity .3s; }
 .tilt:hover::after { opacity: 1; }
 
+/* ---------- 6b. EXPERIENCIA (LÍNEA DE TIEMPO) ---------- */
+.experience .section__title { margin-bottom: var(--sp-12); }
+/* La línea vertical es un degradado en el ::before de la lista */
+.timeline { list-style: none; position: relative; display: grid; gap: var(--sp-6); padding-left: var(--sp-12); }
+.timeline::before { content: ''; position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px; border-radius: 2px; background: linear-gradient(var(--violet), var(--cyan), transparent); }
+.job {
+  --c: var(--violet);
+  position: relative; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); border-radius: var(--r-lg);
+  border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+/* Punto de la línea de tiempo, alineado con la línea vertical */
+.job__dot { position: absolute; left: calc(-1 * var(--sp-12) + 4px); top: 2.4rem; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--cyan); box-shadow: 0 0 18px rgba(34,211,238,.6); }
+.job__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--sp-4); flex-wrap: wrap; margin-bottom: var(--sp-6); }
+.job__role { font-size: var(--fs-xl); letter-spacing: -.02em; }
+.job__company { margin-top: var(--sp-1); font: 600 1.05rem var(--font-display); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.job__date { padding: .35rem .9rem; border-radius: var(--r-full); font-size: .85rem; font-weight: 500; color: var(--text-muted); border: 1px solid var(--border); background: var(--surface); white-space: nowrap; }
+.job__tasks { display: grid; gap: var(--sp-3); margin-bottom: var(--sp-6); color: var(--text-muted); max-width: 70ch; }
+.job__tasks li { position: relative; padding-left: 1.4rem; }
+.job__tasks li::before { content: ''; position: absolute; left: 0; top: .62em; width: 8px; height: 2px; border-radius: 2px; background: var(--grad); }
+.job__tasks strong { color: var(--text); font-weight: 600; }
+.job:hover .chips li { border-color: color-mix(in srgb, var(--c) 45%, transparent); }
+
 /* ---------- 7. TECNOLOGÍAS (MARQUEE) ---------- */
 .tech { overflow: hidden; }
 .tech .section__title { margin-bottom: var(--sp-12); }
@@ -429,6 +451,9 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
   .project { padding: var(--sp-3); border-radius: var(--r-lg); }
   .project__links .btn { flex: 1; }
   .hero__scroll { display: none; }
+  .timeline { padding-left: var(--sp-6); }
+  .timeline::before { left: 3px; }
+  .job__dot { left: calc(-1 * var(--sp-6) - 4px); }
   .footer__row { flex-direction: row; font-size: .9rem; }
 }
 
