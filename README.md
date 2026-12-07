@@ -71,7 +71,7 @@ Abrí la carpeta en VS Code y usá **Live Server**, o abrí `index.html` directo
 
 ## 📂 Mis proyectos
 
-- 🩺 [Turnia](https://turnia-8nc9.onrender.com/): turnos médicos full stack (Next.js, TypeScript y PostgreSQL)
+- 🩺 [Turnia](https://turnia-8nc9.onrender.com/): turnos médicos full stack (Next.js, TypeScript y PostgreSQL) con recepcionista de IA por voz ([probala](https://turnia-8nc9.onrender.com/voz))
 - 🍽️ [Sabores del Norte](https://leonardoquinterosguanca.github.io/sabores-del-norte/): landing para un restaurante
 - 🌤️ [Clima NOA](https://leonardoquinterosguanca.github.io/clima-noa/): app del clima con API
 - ✅ [TaskFlow](https://leonardoquinterosguanca.github.io/task-flow/): gestor de tareas con Kanban
