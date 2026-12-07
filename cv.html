@@ -42,17 +42,19 @@
 
     /* ---------- Hoja A4 ---------- */
     .sheet {
-      width: 210mm; min-height: 297mm; margin: 2rem auto 4rem; background: #fff; font-size: 10.5pt;
+      width: 210mm; min-height: 297mm; margin: 2rem auto 4rem; background: #fff; font-size: 10pt;
       display: grid; grid-template-columns: 66mm 1fr; box-shadow: 0 30px 80px rgba(0,0,0,.5); border-radius: 6px; overflow: hidden;
       animation: entrar .7s cubic-bezier(.22,1,.36,1) both;
     }
     @keyframes entrar { from { opacity: 0; transform: translateY(24px); } }
     aside { background: #0E0E16; color: #E8E8F0; padding: 15mm 8mm; }
-    main { padding: 15mm 12mm; }
-    .mono { width: 24mm; height: 24mm; border-radius: 7mm; display: grid; place-items: center; font: 700 28pt Sora, sans-serif; color: #fff; background: linear-gradient(135deg, #8B5CF6, #22D3EE); margin-bottom: 8mm; }
+    main { padding: 13mm 12mm; }
+    /* Foto: borde con degradado hecho con padding + background */
+    .foto { width: 34mm; aspect-ratio: 1; border-radius: 50%; padding: 1mm; background: linear-gradient(135deg, #8B5CF6, #22D3EE); margin: 0 auto 7mm; }
+    .foto img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
     h1 { font: 700 26pt/1 Sora, sans-serif; letter-spacing: -.02em; }
-    .role { font-size: 13pt; color: var(--violet); font-weight: 600; margin: 3mm 0 5mm; }
-    h2 { font: 600 9.5pt Sora, sans-serif; text-transform: uppercase; letter-spacing: .12em; color: var(--violet); margin: 6mm 0 3mm; padding-bottom: 1.5mm; border-bottom: 1px solid var(--line); }
+    .role { font-size: 13pt; color: var(--violet); font-weight: 600; margin: 2.5mm 0 3mm; }
+    h2 { font: 600 9.5pt Sora, sans-serif; text-transform: uppercase; letter-spacing: .12em; color: var(--violet); margin: 5mm 0 2.5mm; padding-bottom: 1.5mm; border-bottom: 1px solid var(--line); }
     aside h2 { color: #A78BFA; border-color: rgba(255,255,255,.12); }
     aside h2:first-of-type { margin-top: 0; }
     aside p, aside li { font-size: 9pt; color: #C9C9D6; overflow-wrap: break-word; }
@@ -62,16 +64,22 @@
     .chips { display: flex; flex-wrap: wrap; gap: 1.6mm; }
     .chips span { font-size: 8.3pt; padding: .8mm 2.4mm; border-radius: 99px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); }
     main p { color: var(--muted); }
-    .item { margin-bottom: 4mm; }
+    .item { margin-bottom: 3mm; }
     .item__head { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
     .item h3 { font-size: 11pt; font-weight: 600; color: var(--ink); }
     .item .date { font-size: 9pt; color: var(--violet); font-weight: 600; white-space: nowrap; }
     .item .company { font-weight: 600; color: var(--ink); font-size: 10pt; }
-    .item ul { margin: 1.5mm 0 0 4.5mm; color: var(--muted); }
-    .item li { margin-bottom: .8mm; }
+    .item ul { margin: 1mm 0 0 4.5mm; color: var(--muted); }
+    .item li { margin-bottom: .4mm; }
     .item a { color: var(--violet); text-decoration: none; font-size: 9pt; }
     .ref { margin-top: 1.5mm; font-size: 9pt; color: var(--muted); }
     .ref strong { color: var(--ink); }
+    /* Formación full stack: áreas en dos columnas */
+    .areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm 5mm; margin-top: 2mm; }
+    .areas h4 { font: 600 9pt Sora, sans-serif; color: var(--ink); margin-bottom: .5mm; }
+    .areas p { font-size: 8.6pt; line-height: 1.4; }
+    .certs { margin-top: 3mm; font-size: 9pt; color: var(--muted); }
+    .certs strong { color: var(--ink); }
 
     /* ---------- Celular: la hoja se vuelve una sola columna ---------- */
     @media screen and (max-width: 820px) {
@@ -79,6 +87,7 @@
       aside, main { padding: 8mm 6mm; }
       .toolbar .label { display: none; }
       .item__head { flex-direction: column; gap: 0; }
+      .areas { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { .sheet { animation: none; } .toolbar a, .toolbar button { transition: none; } }
 
@@ -86,8 +95,8 @@
     @media print {
       body { background: #fff; }
       .toolbar { display: none; }
-      .sheet { width: 210mm; height: 297mm; margin: 0; box-shadow: none; border-radius: 0; animation: none; grid-template-columns: 66mm 1fr; font-size: 10.5pt; }
-      aside, main { padding: 15mm 8mm; } main { padding: 15mm 12mm; }
+      .sheet { width: 210mm; height: 297mm; margin: 0; box-shadow: none; border-radius: 0; animation: none; grid-template-columns: 66mm 1fr; font-size: 10pt; }
+      aside { padding: 15mm 8mm; } main { padding: 13mm 12mm; }
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
@@ -98,14 +107,14 @@
     <a href="./" aria-label="Volver al portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="label">Volver al portfolio</span></a>
     <div>
       <!-- El ?v= obliga al navegador a bajar la versión nueva: cambialo cada vez que actualices el PDF -->
-      <a href="assets/cv-maximo.pdf?v=2026-12-05" download="CV-Maximo-Full-Stack.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg>PDF</a>
+      <a href="assets/cv-maximo.pdf?v=2026-12-07" download="CV-Maximo-Full-Stack.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg>PDF</a>
       <button class="primary" type="button" onclick="window.print()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M8 14h8v7H8z"/></svg>Imprimir</button>
     </div>
   </nav>
 
   <article class="sheet" aria-label="Currículum de Máximo">
     <aside>
-      <div class="mono" aria-hidden="true">M</div>
+      <div class="foto"><img src="assets/foto-maximo.jpg" alt="Foto de Máximo" width="300" height="300"></div>
       <h2>Contacto</h2>
       <ul>
         <li><strong>Email</strong><a href="mailto:maximoleo30@icloud.com">maximoleo30@icloud.com</a></li>
@@ -115,9 +124,9 @@
         <li><strong>Domicilio</strong>Salta, Argentina</li>
       </ul>
       <h2>Conocimientos técnicos</h2>
-      <div class="chips"><span>React</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>APIs REST</span><span>Fetch / async-await</span><span>JSON</span><span>Git</span><span>GitHub</span><span>npm</span><span>GSAP</span><span>Responsive</span><span>Accesibilidad</span><span>Figma</span></div>
+      <div class="chips"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>APIs REST</span><span>SQL</span><span>PostgreSQL</span><span>HTML5</span><span>CSS3</span><span>Git</span><span>GitHub</span></div>
       <h2>Disponibilidad</h2>
-      <p>Trabajo remoto o freelance, para equipos de cualquier zona horaria (UTC−3).</p>
+      <p><strong>Remoto</strong>Full time · Part time · Contractor</p>
       <h2>Idiomas</h2>
       <ul>
         <li><strong>Español</strong>Nativo</li>
@@ -138,47 +147,52 @@
           <h3>Desarrollador Frontend · Colaboración</h3>
           <span class="date">2024 — Actualidad</span>
         </div>
-        <p class="company">Dos Nube Media</p>
+        <p class="company">Dos Nubes Media</p>
         <ul>
           <li>Desarrollo del frontend de productos propios, como MediQ y DentQ, con React.</li>
           <li>Integración de APIs: conexión del frontend con los servicios del backend.</li>
           <li>Control y prueba de APIs para asegurar que los datos lleguen correctos a la interfaz.</li>
         </ul>
-        <p class="ref"><strong>Referencia:</strong> Dos Nube Media · <a href="tel:+5493515722727">+54 9 3515 72-2727</a></p>
+        <p class="ref"><strong>Referencia:</strong> Dos Nubes Media · <a href="tel:+5493515722727">+54 9 3515 72-2727</a></p>
       </div>
 
       <h2>Proyectos</h2>
       <div class="item">
-        <h3>Sabores del Norte · Landing de restaurante</h3>
+        <div class="item__head">
+          <h3>Sabores del Norte · Landing de restaurante</h3>
+          <a class="date" href="https://leonardoquinterosguanca.github.io/sabores-del-norte/">Ver demo ↗</a>
+        </div>
         <p>Animaciones con GSAP (ScrollTrigger y Flip), menú filtrable, galería con lightbox y reservas con validación.</p>
-        <a href="https://leonardoquinterosguanca.github.io/sabores-del-norte/">leonardoquinterosguanca.github.io/sabores-del-norte</a>
       </div>
       <div class="item">
-        <h3>Clima NOA · App del clima</h3>
+        <div class="item__head">
+          <h3>Clima NOA · App del clima</h3>
+          <a class="date" href="https://leonardoquinterosguanca.github.io/clima-noa/">Ver demo ↗</a>
+        </div>
         <p>Consumo de la API de Open-Meteo con fetch y async/await, autocompletado, geolocalización y gráfico SVG.</p>
-        <a href="https://leonardoquinterosguanca.github.io/clima-noa/">leonardoquinterosguanca.github.io/clima-noa</a>
       </div>
       <div class="item">
-        <h3>TaskFlow · Gestor de tareas</h3>
+        <div class="item__head">
+          <h3>TaskFlow · Gestor de tareas</h3>
+          <a class="date" href="https://leonardoquinterosguanca.github.io/task-flow/">Ver demo ↗</a>
+        </div>
         <p>Vista lista y Kanban con drag and drop táctil, atajos de teclado y persistencia en localStorage.</p>
-        <a href="https://leonardoquinterosguanca.github.io/task-flow/">leonardoquinterosguanca.github.io/task-flow</a>
       </div>
 
       <h2>Formación</h2>
-      <!-- Del más reciente al más antiguo -->
       <div class="item">
         <div class="item__head">
-          <h3>JavaScript · Coderhouse</h3>
-          <span class="date">Nov. 2025</span>
+          <h3>Desarrollo Full Stack</h3>
+          <span class="date">2025 — Actualidad</span>
         </div>
-        <p>Curso certificado de 20 horas a lo largo de 10 semanas.</p>
-      </div>
-      <div class="item">
-        <div class="item__head">
-          <h3>Desarrollo Web · Coderhouse</h3>
-          <span class="date">Ago. 2025</span>
+        <div class="areas">
+          <div><h4>Fundamentos web</h4><p>HTML, CSS, JavaScript y TypeScript.</p></div>
+          <div><h4>Frontend</h4><p>React (componentes, props, estado, hooks, formularios y consumo de APIs) y Next.js (server actions y API routes).</p></div>
+          <div><h4>Backend</h4><p>Node.js con Express y APIs REST.</p></div>
+          <div><h4>Bases de datos</h4><p>SQL y PostgreSQL: tablas, relaciones, JOIN, índices y migraciones.</p></div>
+          <div><h4>Integraciones</h4><p>APIs de terceros, webhooks, OAuth, reintentos y manejo de errores.</p></div>
         </div>
-        <p>Curso certificado de 38 horas a lo largo de 10 semanas.</p>
+        <p class="certs"><strong>Certificados Coderhouse:</strong> Desarrollo Web (38 h, ago. 2025) y JavaScript (20 h, nov. 2025).</p>
       </div>
     </main>
   </article>
