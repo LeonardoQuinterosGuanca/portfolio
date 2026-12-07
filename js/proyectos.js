@@ -6,6 +6,17 @@
 
 const proyectos = [
   {
+    titulo: 'Turnia',
+    tipo: 'Full stack · Turnos médicos',
+    descripcion: 'Sistema de turnos médicos full stack: reserva en 4 pasos, pago de seña confirmado por webhook firmado (HMAC) e idempotente, panel del consultorio con login OAuth, API REST validada con Zod y PostgreSQL con relaciones, índices y migraciones. Bloquea feriados consumiendo una API externa con reintentos.',
+    imagen: 'assets/proyectos/turnia.webp',
+    alt: 'Captura de Turnia: título "Tu próximo turno, sin llamadas" y tarjetas de turnos confirmados',
+    tecnologias: ['TypeScript', 'Next.js', 'React', 'PostgreSQL', 'Drizzle', 'Auth.js', 'Zod', 'Vitest'],
+    demo: 'https://turnia-8nc9.onrender.com/',
+    codigo: 'https://github.com/LeonardoQuinterosGuanca/turnia',
+    color: '#22B8CF',
+  },
+  {
     titulo: 'Sabores del Norte',
     tipo: 'Landing page · Restaurante',
     descripcion: 'Landing para un restaurante de cocina salteña de autor. Tiene hero con parallax, menú filtrable con transiciones Flip, galería con lightbox, carrusel táctil de opiniones y reservas con validación en tiempo real.',
