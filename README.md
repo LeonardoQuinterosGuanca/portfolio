@@ -13,7 +13,7 @@ Mi portfolio personal como **desarrollador full stack junior**. Acá presento qu
 - **Cursor personalizado** que sigue al mouse con suavizado. Solo aparece en escritorio.
 - **Navegación de vidrio** fija, con un indicador que se mueve a la sección activa. En celular tiene un menú hamburguesa animado.
 - **"Sobre mí"** con el texto que se revela palabra por palabra al hacer scroll, más un *bento grid* con contadores animados.
-- **Experiencia**: línea de tiempo con mi trabajo en Dos Nube Media (frontend con React e integración de APIs).
+- **Experiencia**: línea de tiempo con mi trabajo en Dos Nubes Media (frontend con React e integración de APIs).
 - **Marquee de tecnologías** infinito, con íconos de Devicon. Se pausa al pasar el mouse.
 - **Proyectos**: tarjetas con *tilt* 3D, zoom de la imagen y botones "Ver demo" y "Ver código". Se generan desde `js/proyectos.js`.
 - **Contacto**: email que se copia con un clic (muestra un aviso animado), links y formulario con validación conectado a **Formspree**.
