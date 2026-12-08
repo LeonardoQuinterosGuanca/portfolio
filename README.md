@@ -71,6 +71,7 @@ Abrí la carpeta en VS Code y usá **Live Server**, o abrí `index.html` directo
 
 ## 📂 Mis proyectos
 
+- 🤖 [Atendía](https://atendia-domj.onrender.com/): asistente con IA para negocios con RAG (NestJS, PostgreSQL + pgvector, Redis, Docker y Next.js); widget embebible que responde citando la fuente
 - 🩺 [Turnia](https://turnia-8nc9.onrender.com/): turnos médicos full stack (Next.js, TypeScript y PostgreSQL) con recepcionista de IA por voz ([probala](https://turnia-8nc9.onrender.com/voz))
 - 🍽️ [Sabores del Norte](https://leonardoquinterosguanca.github.io/sabores-del-norte/): landing para un restaurante
 - 🌤️ [Clima NOA](https://leonardoquinterosguanca.github.io/clima-noa/): app del clima con API

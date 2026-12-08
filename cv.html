@@ -107,7 +107,7 @@
     <a href="./" aria-label="Volver al portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="label">Volver al portfolio</span></a>
     <div>
       <!-- El ?v= obliga al navegador a bajar la versión nueva: cambialo cada vez que actualices el PDF -->
-      <a href="assets/cv-maximo.pdf?v=2026-12-07c" download="CV-Maximo-Full-Stack.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg>PDF</a>
+      <a href="assets/cv-maximo.pdf?v=2026-12-08" download="CV-Maximo-Full-Stack.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg>PDF</a>
       <button class="primary" type="button" onclick="window.print()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M8 14h8v7H8z"/></svg>Imprimir</button>
     </div>
   </nav>
@@ -124,7 +124,7 @@
         <li><strong>Domicilio</strong>Salta, Argentina</li>
       </ul>
       <h2>Conocimientos técnicos</h2>
-      <div class="chips"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>APIs REST</span><span>SQL</span><span>PostgreSQL</span><span>HTML5</span><span>CSS3</span><span>APIs de IA</span><span>Git</span><span>GitHub</span></div>
+      <div class="chips"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>NestJS</span><span>APIs REST</span><span>SQL</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>HTML5</span><span>CSS3</span><span>APIs de IA</span><span>RAG</span><span>Git</span><span>GitHub Actions</span></div>
       <h2>Disponibilidad</h2>
       <p><strong>Remoto</strong>Full time · Part time · Contractor</p>
       <h2>Idiomas</h2>
@@ -159,12 +159,19 @@
       <h2>Proyectos</h2>
       <div class="item">
         <div class="item__head">
+          <h3>Atendía · Asistente con IA para negocios</h3>
+          <a class="date" href="https://atendia-domj.onrender.com/">Ver demo ↗</a>
+        </div>
+        <p>NestJS y PostgreSQL + pgvector: API multi-tenant con JWT, RAG que cita la fuente, colas con Redis, streaming (SSE) y widget embebible. Panel en Next.js, 66 tests, Docker y CI/CD.</p>
+      </div>
+      <div class="item">
+        <div class="item__head">
           <h3>Turnia · Turnos médicos full stack</h3>
           <a class="date" href="https://turnia-8nc9.onrender.com/">Ver demo ↗</a>
         </div>
-        <p>Next.js, TypeScript y PostgreSQL: server actions, API REST con Zod, login OAuth, webhooks firmados e idempotentes, migraciones y reintentos. Incluye una recepcionista con IA que reserva turnos por voz (Gemini con function calling y ElevenLabs).</p>
+        <p>Next.js y PostgreSQL: API REST con Zod, login OAuth y webhooks firmados e idempotentes. Recepcionista con IA que reserva turnos por voz (Gemini y ElevenLabs).</p>
       </div>
-      <p class="certs"><strong>Otros proyectos:</strong> <a href="https://leonardoquinterosguanca.github.io/sabores-del-norte/">Sabores del Norte</a> (landing con GSAP y reservas), <a href="https://leonardoquinterosguanca.github.io/clima-noa/">Clima NOA</a> (app del clima con API REST) y <a href="https://leonardoquinterosguanca.github.io/task-flow/">TaskFlow</a> (Kanban con drag and drop).</p>
+      <p class="certs"><strong>Otros proyectos:</strong> <a href="https://leonardoquinterosguanca.github.io/sabores-del-norte/">Sabores del Norte</a> (GSAP), <a href="https://leonardoquinterosguanca.github.io/clima-noa/">Clima NOA</a> (API REST) y <a href="https://leonardoquinterosguanca.github.io/task-flow/">TaskFlow</a> (Kanban).</p>
 
       <h2>Formación</h2>
       <div class="item">
@@ -174,10 +181,10 @@
         </div>
         <div class="areas">
           <div><h4>Fundamentos web</h4><p>HTML, CSS, JavaScript y TypeScript.</p></div>
-          <div><h4>Frontend</h4><p>React (componentes, props, estado, hooks, formularios y consumo de APIs) y Next.js (server actions y API routes).</p></div>
-          <div><h4>Backend</h4><p>Node.js con Express y APIs REST.</p></div>
-          <div><h4>Bases de datos</h4><p>SQL y PostgreSQL: tablas, relaciones, JOIN, índices y migraciones.</p></div>
-          <div><h4>Integraciones</h4><p>APIs de terceros, APIs de IA (function calling), webhooks, OAuth, reintentos y manejo de errores.</p></div>
+          <div><h4>Frontend</h4><p>React (hooks, formularios y consumo de APIs) y Next.js (server actions y API routes).</p></div>
+          <div><h4>Backend</h4><p>Node.js, Express y NestJS: APIs REST, JWT, Redis, Docker y CI/CD.</p></div>
+          <div><h4>Bases de datos</h4><p>SQL y PostgreSQL: relaciones, JOIN, índices, migraciones y pgvector.</p></div>
+          <div><h4>Integraciones</h4><p>APIs de IA (function calling y RAG), streaming, webhooks y OAuth.</p></div>
         </div>
         <p class="certs"><strong>Certificados Coderhouse:</strong> Desarrollo Web (38 h, ago. 2025) y JavaScript (20 h, nov. 2025).</p>
       </div>

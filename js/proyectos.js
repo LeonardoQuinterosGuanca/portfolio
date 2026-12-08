@@ -6,6 +6,17 @@
 
 const proyectos = [
   {
+    titulo: 'Atendía',
+    tipo: 'Full stack · IA para negocios (RAG)',
+    descripcion: 'Asistente con IA que responde a los clientes de cada negocio solo con su propia información, citando de qué documento salió cada respuesta. Backend en NestJS multi-tenant con JWT y refresh tokens rotativos, RAG con embeddings en PostgreSQL + pgvector, cola de procesamiento con BullMQ y Redis, y respuestas en streaming (SSE). Widget embebible con una línea de código, panel en Next.js con estadísticas, 66 tests, Docker y CI/CD con GitHub Actions.',
+    imagen: 'assets/proyectos/atendia.webp',
+    alt: 'Captura de Atendía: título "Tu negocio responde solo. Con tu información." y un chat que responde citando un PDF',
+    tecnologias: ['TypeScript', 'NestJS', 'Next.js', 'PostgreSQL', 'pgvector', 'Redis', 'Docker', 'Gemini API'],
+    demo: 'https://atendia-domj.onrender.com/',
+    codigo: 'https://github.com/LeonardoQuinterosGuanca/atendia',
+    color: '#8B5CF6',
+  },
+  {
     titulo: 'Turnia',
     tipo: 'Full stack · Turnos médicos',
     descripcion: 'Sistema de turnos médicos full stack: reserva en 4 pasos, pago de seña confirmado por webhook firmado (HMAC) e idempotente, panel del consultorio con login OAuth, API REST con Zod y PostgreSQL con índices y migraciones. Incluye Lía, una recepcionista con IA que atiende por voz: entiende el pedido, consulta horarios y reserva el turno usando function calling de Gemini, con voz natural de ElevenLabs.',
